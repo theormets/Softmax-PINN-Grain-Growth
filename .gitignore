@@ -1,0 +1,8 @@
+*.asv
+*.m~
+*.tmp
+*.log
+*.tar.gz
+__pycache__/
+.DS_Store
+04_Additional_Experiments/

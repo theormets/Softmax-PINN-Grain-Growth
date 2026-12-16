@@ -1,0 +1,80 @@
+===== FINAL MATLAB SMOKE TEST =====
+MATLAB version: 25.1.0.2973910 (R2025a) Update 1
+GPU available: 1
+Working directory: /tmp
+
+===== 1. PORTABLE MODEL PATHS =====
+PASS: All 19 circular paths resolve locally.
+
+===== 2. NETWORK LOADING AND INFERENCE =====
+PASS 01/37 | Circular | NAC_A_Final.mat | partition=5.285e-08 | embedded Softmax
+PASS 02/37 | Circular | NAC_ITJ_Final.mat | partition=5.705e-08 | embedded Softmax
+PASS 03/37 | Circular | NAC_A_Final.mat | partition=5.180e-08 | embedded Softmax
+PASS 04/37 | Circular | NAC_I_Final.mat | partition=4.124e-08 | embedded Softmax
+PASS 05/37 | Circular | NAC_U_Final.mat | partition=4.395e-08 | embedded Softmax
+PASS 06/37 | Circular | NAC_I_Final.mat | partition=3.705e-08 | embedded Softmax
+PASS 07/37 | Circular | NAC_U_Final.mat | partition=9.814e-08 | embedded Softmax
+PASS 08/37 | Circular | NAC_I_Final.mat | partition=5.673e-08 | embedded Softmax
+PASS 09/37 | Circular | NAC_U_Final.mat | partition=5.458e-08 | embedded Softmax
+PASS 10/37 | Circular | NAC_A_Final.mat | partition=4.119e-08 | embedded Softmax
+PASS 11/37 | Circular | NAC_ITJ_Final.mat | partition=4.142e-08 | embedded Softmax
+PASS 12/37 | Circular | NAC_I_Final.mat | partition=5.245e-08 | embedded Softmax
+PASS 13/37 | Circular | NAC_U_Final.mat | partition=5.640e-08 | embedded Softmax
+PASS 14/37 | Circular | NAC_A_Final.mat | partition=1.030e-07 | embedded Softmax
+PASS 15/37 | Circular | NAC_ITJ_Final.mat | partition=1.342e-07 | embedded Softmax
+PASS 16/37 | Circular | NAC_I_Final.mat | partition=8.086e-08 | embedded Softmax
+PASS 17/37 | Circular | NAC_U_Final.mat | partition=1.006e-07 | embedded Softmax
+PASS 18/37 | Circular | NAC_Soft_I_Final.mat | partition=1.422e-03 | raw soft-model output
+PASS 19/37 | Circular | NAC_Soft_U_Final.mat | partition=1.140e-03 | raw soft-model output
+PASS 20/37 | Elliptical | NAC_ITJ_Final.mat | partition=1.036e-07 | embedded Softmax
+PASS 21/37 | Elliptical | NAC_I_Final.mat | partition=4.777e-08 | embedded Softmax
+PASS 22/37 | Elliptical | NAC_U_Final.mat | partition=8.111e-08 | embedded Softmax
+PASS 23/37 | Elliptical | NAC_ITJ_Final.mat | partition=9.127e-08 | embedded Softmax
+PASS 24/37 | Elliptical | NAC_I_Final.mat | partition=5.165e-08 | embedded Softmax
+PASS 25/37 | Elliptical | NAC_U_Final.mat | partition=1.133e-07 | embedded Softmax
+PASS 26/37 | Elliptical | NAC_ITJ_Final.mat | partition=7.480e-08 | embedded Softmax
+PASS 27/37 | Elliptical | NAC_I_Final.mat | partition=7.948e-08 | embedded Softmax
+PASS 28/37 | Elliptical | NAC_U_Final.mat | partition=7.752e-08 | embedded Softmax
+PASS 29/37 | Anisotropic | NAC_ITJ_Final.mat | partition=4.948e-08 | embedded Softmax
+PASS 30/37 | Anisotropic | NAC_I_Final.mat | partition=8.167e-08 | embedded Softmax
+PASS 31/37 | Anisotropic | NAC_U_Final.mat | partition=4.994e-08 | embedded Softmax
+PASS 32/37 | Anisotropic | NAC_ITJ_Final.mat | partition=1.221e-07 | embedded Softmax
+PASS 33/37 | Anisotropic | NAC_I_Final.mat | partition=1.977e-08 | embedded Softmax
+PASS 34/37 | Anisotropic | NAC_U_Final.mat | partition=3.566e-08 | embedded Softmax
+PASS 35/37 | Anisotropic | NAC_ITJ_Final.mat | partition=4.533e-08 | embedded Softmax
+PASS 36/37 | Anisotropic | NAC_I_Final.mat | partition=5.099e-08 | embedded Softmax
+PASS 37/37 | Anisotropic | NAC_U_Final.mat | partition=3.935e-08 | embedded Softmax
+
+===== 3. ARCHIVED TRAINING RECORDS =====
+Network checkpoints: 1480/1480
+Adaptive candidate pools: 156/156
+
+===== 4. ISOTROPIC REFERENCES =====
+PASS: Circular reference T=20.
+PASS: Elliptical reference T=5.
+
+===== 5. ANISOTROPIC REFERENCES =====
+PASS: Numerical Wulff dataset loaded.
+    {'H'}
+    {'R'}
+
+PASS: Anisotropic three-grain dataset loaded.
+    {'j'}
+    {'m'}
+    {'r'}
+
+
+===== FINAL VERIFICATION SUMMARY =====
+Circular networks: 19/19
+Elliptical networks: 9/9
+Anisotropic networks: 9/9
+Network loading: 37/37
+Finite forward passes: 37/37
+Hard-constrained diagnostics: 35/35
+Soft-constrained diagnostics: 2/2
+Maximum hard partition error: 1.341905e-07
+Network checkpoints: 1480/1480
+Adaptive candidate pools: 156/156
+Total network issues: 0
+
+===== FINAL MATLAB SMOKE TEST PASSED =====

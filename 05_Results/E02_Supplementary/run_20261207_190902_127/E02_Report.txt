@@ -1,0 +1,107 @@
+Circular 2026 NAC_U
+Circular 2026 NAC_I
+Circular 2026 NAC_ITJ
+Circular 2027 NAC_U
+Circular 2027 NAC_I
+Circular 2027 NAC_ITJ
+Circular 2028 NAC_U
+Circular 2028 NAC_I
+Circular 2028 NAC_ITJ
+Elliptical 2026 NAC_U
+Elliptical 2026 NAC_I
+Elliptical 2026 NAC_ITJ
+Elliptical 2027 NAC_U
+Elliptical 2027 NAC_I
+Elliptical 2027 NAC_ITJ
+Elliptical 2028 NAC_U
+Elliptical 2028 NAC_I
+Elliptical 2028 NAC_ITJ
+      Geometry      Seed      Model      RecordedSeconds                       TimingScope                       SharedWarmupSeconds    CPUGridMedianSeconds    CPUQueryMedianSeconds    GridPoints    QueryPoints    Parameters    WeightPayloadBytes    SixReferenceSnapshotsBytes
+    ____________    ____    _________    _______________    _________________________________________________    ___________________    ____________________    _____________________    __________    ___________    __________    __________________    __________________________
+
+    "Circular"      2026    "NAC_U"          2664.4         "Original timer includes training and evaluation"             NaN                  0.1427                 0.015305             40401          4096          13403             53612                   5.8177e+06        
+    "Circular"      2026    "NAC_I"          2598.3         "Original timer includes training and evaluation"             NaN                 0.15034                 0.014709             40401          4096          13403             53612                   5.8177e+06        
+    "Circular"      2026    "NAC_ITJ"          2573         "Original timer includes training and evaluation"             NaN                 0.16638                 0.017574             40401          4096          13403             53612                   5.8177e+06        
+    "Circular"      2027    "NAC_U"          2688.3         "Original timer includes training and evaluation"           49.56                 0.13585                 0.013962             40401          4096          13403             53612                   5.8177e+06        
+    "Circular"      2027    "NAC_I"          2649.9         "Original timer includes training and evaluation"           49.56                 0.14241                 0.015526             40401          4096          13403             53612                   5.8177e+06        
+    "Circular"      2027    "NAC_ITJ"        2655.8         "Original timer includes training and evaluation"           49.56                 0.12269                 0.013117             40401          4096          13403             53612                   5.8177e+06        
+    "Circular"      2028    "NAC_U"          2689.9         "Original timer includes training and evaluation"          40.342                 0.16131                 0.017116             40401          4096          13403             53612                   5.8177e+06        
+    "Circular"      2028    "NAC_I"          2652.3         "Original timer includes training and evaluation"          40.342                 0.13742                 0.015089             40401          4096          13403             53612                   5.8177e+06        
+    "Circular"      2028    "NAC_ITJ"        2677.4         "Original timer includes training and evaluation"          40.342                 0.12797                 0.013699             40401          4096          13403             53612                   5.8177e+06        
+    "Elliptical"    2026    "NAC_U"          2888.2         "Physics-training timer, excludes evaluation"               46.22                 0.12392                 0.012802             40401          4096          13403             53612                   5.8177e+06        
+    "Elliptical"    2026    "NAC_I"          2965.4         "Physics-training timer, excludes evaluation"               46.22                 0.12943                 0.013379             40401          4096          13403             53612                   5.8177e+06        
+    "Elliptical"    2026    "NAC_ITJ"        2959.6         "Physics-training timer, excludes evaluation"               46.22                 0.12557                 0.013308             40401          4096          13403             53612                   5.8177e+06        
+    "Elliptical"    2027    "NAC_U"          3006.3         "Physics-training timer, excludes evaluation"              49.258                 0.12569                 0.013322             40401          4096          13403             53612                   5.8177e+06        
+    "Elliptical"    2027    "NAC_I"          2927.9         "Physics-training timer, excludes evaluation"              49.258                 0.13244                 0.014156             40401          4096          13403             53612                   5.8177e+06        
+    "Elliptical"    2027    "NAC_ITJ"        3106.4         "Physics-training timer, excludes evaluation"              49.258                 0.13088                 0.013566             40401          4096          13403             53612                   5.8177e+06        
+    "Elliptical"    2028    "NAC_U"          2852.4         "Physics-training timer, excludes evaluation"              41.934                  0.1337                 0.014245             40401          4096          13403             53612                   5.8177e+06        
+    "Elliptical"    2028    "NAC_I"            2839         "Physics-training timer, excludes evaluation"              41.934                 0.12804                 0.013642             40401          4096          13403             53612                   5.8177e+06        
+    "Elliptical"    2028    "NAC_ITJ"        2785.3         "Physics-training timer, excludes evaluation"              41.934                 0.12668                 0.013393             40401          4096          13403             53612                   5.8177e+06        
+
+      Geometry        Model      Radius    GroupCount    mean_mean_AngleMAE    std_mean_AngleMAE    min_mean_AngleMAE    mean_sum_Valid    std_sum_Valid    min_sum_Valid
+    ____________    _________    ______    __________    __________________    _________________    _________________    ______________    _____________    _____________
+
+    "Circular"      "NAC_I"       0.04         3               8.3367               0.26239              8.0823                10                0               10      
+    "Circular"      "NAC_I"       0.06         3                10.22               0.33691              9.8307                10                0               10      
+    "Circular"      "NAC_I"       0.08         3               11.328               0.37764              10.916                10                0               10      
+    "Circular"      "NAC_I"        0.1         3                 11.7               0.39878              11.293                10                0               10      
+    "Circular"      "NAC_ITJ"     0.04         3               6.0286               0.55847              5.5486                10                0               10      
+    "Circular"      "NAC_ITJ"     0.06         3               7.5889               0.63994              6.9451                10                0               10      
+    "Circular"      "NAC_ITJ"     0.08         3               8.8225               0.65737               8.108                10                0               10      
+    "Circular"      "NAC_ITJ"      0.1         3               9.5552               0.69232              8.7896                10                0               10      
+    "Circular"      "NAC_U"       0.04         3               10.835               0.49159              10.317                10                0               10      
+    "Circular"      "NAC_U"       0.06         3               13.098                0.4946              12.613                10                0               10      
+    "Circular"      "NAC_U"       0.08         3               14.161               0.42991              13.742                10                0               10      
+    "Circular"      "NAC_U"        0.1         3               14.248               0.36478              13.898                10                0               10      
+    "Elliptical"    "NAC_I"       0.04         3               9.9402               0.57598              9.3489                10                0               10      
+    "Elliptical"    "NAC_I"       0.06         3               11.833               0.65181              11.129                10                0               10      
+    "Elliptical"    "NAC_I"       0.08         3               12.967               0.68342              12.215                10                0               10      
+    "Elliptical"    "NAC_I"        0.1         3               13.299               0.75167              12.474                10                0               10      
+    "Elliptical"    "NAC_ITJ"     0.04         3               6.4874                1.3653              4.9345                10                0               10      
+    "Elliptical"    "NAC_ITJ"     0.06         3               7.9806                1.6154              6.1232                10                0               10      
+    "Elliptical"    "NAC_ITJ"     0.08         3               9.2411                1.8111              7.1524                10                0               10      
+    "Elliptical"    "NAC_ITJ"      0.1         3               10.061                2.0393              7.7076                10                0               10      
+    "Elliptical"    "NAC_U"       0.04         3               13.694               0.46546              13.347                10                0               10      
+    "Elliptical"    "NAC_U"       0.06         3               15.746               0.28995              15.466                10                0               10      
+    "Elliptical"    "NAC_U"       0.08         3               16.585               0.27674              16.274                10                0               10      
+    "Elliptical"    "NAC_U"        0.1         3                16.49               0.33047              16.134                10                0               10      
+
+      Geometry        Model      GroupCount    mean_FinalRMSE    std_FinalRMSE    mean_TJPosition    std_TJPosition    mean_TJAngle    std_TJAngle    mean_AreaError    std_AreaError    Nondominated
+    ____________    _________    __________    ______________    _____________    _______________    ______________    ____________    ___________    ______________    _____________    ____________
+
+    "Circular"      "NAC_I"          3            0.014126         0.0020765          0.019595          0.001945           10.22         0.33691         0.71184           0.51019          true     
+    "Circular"      "NAC_ITJ"        3            0.025079         0.0045252         0.0051009          0.001243          7.5889         0.63994          10.308            2.1704          true     
+    "Circular"      "NAC_U"          3            0.019582         0.0022016          0.022219         0.0031128          13.098          0.4946          1.9986           0.51348          false    
+    "Elliptical"    "NAC_I"          3            0.017338          0.004684          0.021664          0.006987          11.833         0.65181          1.8207            0.6393          true     
+    "Elliptical"    "NAC_ITJ"        3            0.029567         0.0088347         0.0076224         0.0035851          7.9806          1.6154          11.732            4.5417          true     
+    "Elliptical"    "NAC_U"          3            0.026794         0.0057747          0.032359         0.0052319          15.746         0.28995           3.833            2.2726          false    
+
+      Geometry         Residual          PhysicalMetric       N    SpearmanRho
+    ____________    ______________    ____________________    _    ___________
+
+    "Circular"      "PDEUniform"      "FinalRMSE"             9       0.16667 
+    "Circular"      "PDEUniform"      "FinalInterfaceRMSE"    9       0.16667 
+    "Circular"      "PDEUniform"      "AreaError"             9       0.11667 
+    "Circular"      "PDEUniform"      "SlopeError"            9       0.11667 
+    "Circular"      "PDEUniform"      "TJAngle"               9       0.81667 
+    "Circular"      "PDEUniform"      "TJPosition"            9       0.61667 
+    "Circular"      "PDEInterface"    "FinalRMSE"             9     -0.016667 
+    "Circular"      "PDEInterface"    "FinalInterfaceRMSE"    9     -0.016667 
+    "Circular"      "PDEInterface"    "AreaError"             9          -0.1 
+    "Circular"      "PDEInterface"    "SlopeError"            9          -0.1 
+    "Circular"      "PDEInterface"    "TJAngle"               9           0.9 
+    "Circular"      "PDEInterface"    "TJPosition"            9       0.76667 
+    "Elliptical"    "PDEUniform"      "FinalRMSE"             9       0.48333 
+    "Elliptical"    "PDEUniform"      "FinalInterfaceRMSE"    9       0.41667 
+    "Elliptical"    "PDEUniform"      "AreaError"             9     -0.066667 
+    "Elliptical"    "PDEUniform"      "SlopeError"            9      0.066667 
+    "Elliptical"    "PDEUniform"      "TJAngle"               9       0.86667 
+    "Elliptical"    "PDEUniform"      "TJPosition"            9       0.88333 
+    "Elliptical"    "PDEInterface"    "FinalRMSE"             9       0.43333 
+    "Elliptical"    "PDEInterface"    "FinalInterfaceRMSE"    9       0.33333 
+    "Elliptical"    "PDEInterface"    "AreaError"             9      -0.21667 
+    "Elliptical"    "PDEInterface"    "SlopeError"            9     -0.083333 
+    "Elliptical"    "PDEInterface"    "TJAngle"               9       0.93333 
+    "Elliptical"    "PDEInterface"    "TJPosition"            9          0.95 
+
+E02 COMPLETE: /data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/05_Results/E02_Supplementary/run_20261207_190902_127

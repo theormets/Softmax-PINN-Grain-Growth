@@ -1,0 +1,38 @@
+
+Auditing seed 2026 NAC_U
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2026 NAC_I
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2026 NAC_ITJ
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2027 NAC_U
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2027 NAC_I
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2027 NAC_ITJ
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2028 NAC_U
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2028 NAC_I
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2028 NAC_ITJ
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+      <strong>Model</strong>      <strong>GroupCount</strong>    <strong>mean_FinalRMSE</strong>    <strong>std_FinalRMSE</strong>    <strong>mean_FinalInterfaceRMSE</strong>    <strong>std_FinalInterfaceRMSE</strong>    <strong>mean_FinalAreaRelativeErrorPct</strong>    <strong>std_FinalAreaRelativeErrorPct</strong>    <strong>mean_R2SlopeErrorPct</strong>    <strong>std_R2SlopeErrorPct</strong>    <strong>mean_MeanTJAngleMAE</strong>    <strong>std_MeanTJAngleMAE</strong>    <strong>mean_MeanTJPositionError</strong>    <strong>std_MeanTJPositionError</strong>
+    <strong>_________</strong>    <strong>__________</strong>    <strong>______________</strong>    <strong>_____________</strong>    <strong>_______________________</strong>    <strong>______________________</strong>    <strong>______________________________</strong>    <strong>_____________________________</strong>    <strong>____________________</strong>    <strong>___________________</strong>    <strong>___________________</strong>    <strong>__________________</strong>    <strong>________________________</strong>    <strong>_______________________</strong>
+
+    "NAC_I"          3             0.02187         0.0030825             0.080011                   0.010892                       1.4593                           0.96521                      8.1704                 6.5412                  15.78                 1.0742                  0.030788                   0.0030739       
+    "NAC_ITJ"        3            0.030967          0.013183              0.11154                   0.043268                        9.769                            9.2719                      63.122                  62.69                 8.4407                 3.6009                 0.0073952                  0.00031819       
+    "NAC_U"          3            0.028023         0.0021977              0.10143                  0.0079968                       2.4051                            1.8175                      14.386                 10.108                 20.072                0.53232                  0.036985                   0.0027115       
+
+[Warning: Vectorized content might take a long time to create, or
+it might contain unexpected results. Set 'ContentType' to 'image'
+for better performance. <a href="matlab:warning('off', 'MATLAB:print:ContentTypeImageSuggested')">Click here</a> to not see this message again.] 
+E03 AUDIT PASS: 9/9 networks, 360/360 checkpoints; output /data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/05_Results/E03_Final/run_20261212_083543_194

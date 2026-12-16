@@ -1,0 +1,18 @@
+T=5 seed=2026 | 39 pools audited
+T=10 seed=2026 | 39 pools audited
+T=5 seed=2027 | 39 pools audited
+T=5 seed=2028 | 39 pools audited
+B10.4 complete | pools 156/156 | bins 1560/1560
+    <strong>Horizon</strong>    <strong>Seed</strong>    <strong>Epoch</strong>    <strong>mean_InterfaceESS</strong>       <strong>mean_TJESS</strong>       <strong>mean_DrawInterfaceRefFraction</strong>    <strong>mean_DrawTJRefFraction</strong>    <strong>mean_DrawInterfaceCentralFraction</strong>    <strong>mean_DrawTJCentralFraction</strong>
+    <strong>_______</strong>    <strong>____</strong>    <strong>_____</strong>    <strong>_________________</strong>    <strong>________________</strong>    <strong>_____________________________</strong>    <strong>______________________</strong>    <strong>_________________________________</strong>    <strong>__________________________</strong>
+
+       5       2026     101      214.20211502521     21.7955624134423          0.721019751608559             0.49068051791629               0.630267095615741                0.808175248419151     
+       5       2026    3901     206.608757850192     24.7403857054477          0.995727966482119            0.742396868413129               0.633955558880742                0.907196627521831     
+       5       2027     101     207.576049950641     39.6637624807827          0.702820589555589            0.395272508280638               0.615558132575191                0.965853658536585     
+       5       2027    3901     162.434872260963     50.4869470999379          0.660799790513243            0.121996386630533               0.484393236570403                 0.84775669978922     
+       5       2028     101     221.204784276872     25.2993451676505          0.465913511895855            0.539370671484493               0.563646565913512                0.843646492020476     
+       5       2028    3901     217.340008141874     30.7697917502098          0.993894957354481            0.769241192411924               0.635074068532096                0.937729599518218     
+      10       2026     101     206.037770486064     22.2506761234981          0.425725721981146            0.386886479975911               0.571618285201257                0.769015356820235     
+      10       2026    3901     204.955759630059     25.0724913461075          0.971296573395182            0.759530261969286               0.632728565015712                0.920671484492623     
+
+Output: /data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/05_Results/B10_4_Adaptive_Collocation_Audit/20261205_152710_073

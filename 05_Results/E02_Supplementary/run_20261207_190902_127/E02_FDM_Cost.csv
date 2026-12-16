@@ -1,0 +1,3 @@
+Geometry,Horizon,RecordedSeconds,TimingScope,ReferencePath
+Circular,20,790.168409,"Recorded T20 total, includes per-step diagnostics",/data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/04_Additional_Experiments/B07_3_Thin_Interface_FDM/20261204_080152_690/NAC_Extended.mat
+Elliptical,5,99,"Recorded elapsed at t=5, rounded to 0.1 s",/data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/04_Additional_Experiments/E01_Elliptical_Benchmark/20261206_130942_125/NAC_Ellipse_Reference.mat

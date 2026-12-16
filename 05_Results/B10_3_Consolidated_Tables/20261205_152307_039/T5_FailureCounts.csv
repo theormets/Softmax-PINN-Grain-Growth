@@ -1,0 +1,5 @@
+Model,PrematureAreaLossRuns,TotalRuns,ValidTJCount,ExpectedTJCount
+NAC_U,0,3,30,30
+NAC_I,0,3,30,30
+NAC_ITJ,0,3,30,30
+NAC_A,1,3,22,30

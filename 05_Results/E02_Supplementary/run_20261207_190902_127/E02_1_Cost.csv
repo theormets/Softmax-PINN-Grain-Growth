@@ -1,0 +1,19 @@
+Geometry,Seed,Model,RecordedSeconds,TimingScope,SharedWarmupSeconds,CPUGridMedianSeconds,CPUQueryMedianSeconds,GridPoints,QueryPoints,Parameters,WeightPayloadBytes,SixReferenceSnapshotsBytes
+Circular,2026,NAC_U,2664.397302,"Original timer includes training and evaluation",NaN,0.1427,0.015305,40401,4096,13403,53612,5817744
+Circular,2026,NAC_I,2598.286491,"Original timer includes training and evaluation",NaN,0.150342,0.014709,40401,4096,13403,53612,5817744
+Circular,2026,NAC_ITJ,2572.999873,"Original timer includes training and evaluation",NaN,0.166376,0.017574,40401,4096,13403,53612,5817744
+Circular,2027,NAC_U,2688.347136,"Original timer includes training and evaluation",49.560037,0.13585,0.013962,40401,4096,13403,53612,5817744
+Circular,2027,NAC_I,2649.876627,"Original timer includes training and evaluation",49.560037,0.142407,0.015526,40401,4096,13403,53612,5817744
+Circular,2027,NAC_ITJ,2655.777356,"Original timer includes training and evaluation",49.560037,0.122692,0.013117,40401,4096,13403,53612,5817744
+Circular,2028,NAC_U,2689.914056,"Original timer includes training and evaluation",40.342089,0.161306,0.017116,40401,4096,13403,53612,5817744
+Circular,2028,NAC_I,2652.325711,"Original timer includes training and evaluation",40.342089,0.13742,0.015089,40401,4096,13403,53612,5817744
+Circular,2028,NAC_ITJ,2677.377471,"Original timer includes training and evaluation",40.342089,0.127974,0.013699,40401,4096,13403,53612,5817744
+Elliptical,2026,NAC_U,2888.247092,"Physics-training timer, excludes evaluation",46.219691,0.123919,0.012802,40401,4096,13403,53612,5817744
+Elliptical,2026,NAC_I,2965.428868,"Physics-training timer, excludes evaluation",46.219691,0.129433,0.013379,40401,4096,13403,53612,5817744
+Elliptical,2026,NAC_ITJ,2959.555401,"Physics-training timer, excludes evaluation",46.219691,0.125574,0.013308,40401,4096,13403,53612,5817744
+Elliptical,2027,NAC_U,3006.272863,"Physics-training timer, excludes evaluation",49.257713,0.125692,0.013322,40401,4096,13403,53612,5817744
+Elliptical,2027,NAC_I,2927.856149,"Physics-training timer, excludes evaluation",49.257713,0.132444,0.014156,40401,4096,13403,53612,5817744
+Elliptical,2027,NAC_ITJ,3106.375867,"Physics-training timer, excludes evaluation",49.257713,0.130877,0.013566,40401,4096,13403,53612,5817744
+Elliptical,2028,NAC_U,2852.371337,"Physics-training timer, excludes evaluation",41.934211,0.133699,0.014245,40401,4096,13403,53612,5817744
+Elliptical,2028,NAC_I,2839.019446,"Physics-training timer, excludes evaluation",41.934211,0.128041,0.013642,40401,4096,13403,53612,5817744
+Elliptical,2028,NAC_ITJ,2785.331873,"Physics-training timer, excludes evaluation",41.934211,0.12668,0.013393,40401,4096,13403,53612,5817744

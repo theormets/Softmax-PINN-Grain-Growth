@@ -1,0 +1,83 @@
+
+[1/19] NAC_U T=5 seed=2026
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.017739325 | PDE check 1 | TJ 10/10
+
+[2/19] NAC_I T=5 seed=2026
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.012171872 | PDE check 1 | TJ 10/10
+
+[3/19] NAC_ITJ T=5 seed=2026
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.019856514 | PDE check 1 | TJ 10/10
+
+[4/19] NAC_A T=5 seed=2026
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.015196099 | PDE check 1 | TJ 10/10
+
+[5/19] NAC_U T=10 seed=2026
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.033387228 | PDE check 1 | TJ 20/20
+
+[6/19] NAC_I T=10 seed=2026
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.023035825 | PDE check 1 | TJ 20/20
+
+[7/19] NAC_A T=10 seed=2026
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.039465257 | PDE check 1 | TJ 20/20
+
+[8/19] NAC_U T=20 seed=2026
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.092082923 | PDE check 1 | TJ 40/40
+
+[9/19] NAC_I T=20 seed=2026
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.11475798 | PDE check 1 | TJ 40/40
+
+[10/19] NAC_U T=5 seed=2027
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.022020426 | PDE check 1 | TJ 10/10
+
+[11/19] NAC_I T=5 seed=2027
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.016306419 | PDE check 1 | TJ 10/10
+
+[12/19] NAC_ITJ T=5 seed=2027
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.027555282 | PDE check 1 | TJ 10/10
+
+[13/19] NAC_A T=5 seed=2027
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.18075575 | PDE check 1 | TJ 2/10
+
+[14/19] NAC_U T=5 seed=2028
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.018987747 | PDE check 1 | TJ 10/10
+
+[15/19] NAC_I T=5 seed=2028
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.013899833 | PDE check 1 | TJ 10/10
+
+[16/19] NAC_ITJ T=5 seed=2028
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.027826411 | PDE check 1 | TJ 10/10
+
+[17/19] NAC_A T=5 seed=2028
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.023720433 | PDE check 1 | TJ 10/10
+
+[18/19] NAC_Soft_U T=5 seed=2026
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.017267705 | PDE check 1 | TJ 10/10
+
+[19/19] NAC_Soft_I T=5 seed=2026
+PASS=1 | snapshot max diff 0.000e+00 | RMSE diff 0.000e+00 | final RMSE 0.014084912 | PDE check 1 | TJ 10/10
+
+B10.2 evaluated 19/19; passing 19/19
+Output: /data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/05_Results/B10_2_Independent_Reevaluation/20261205_151841_557
+       <strong>Model</strong>        <strong>Horizon</strong>    <strong>Seed</strong>        <strong>FinalRMSE</strong>         <strong>SnapshotMaxDifference</strong>    <strong>MaxRMSEDifference</strong>    <strong>DerivativePass</strong>    <strong>ValidTJCount</strong>    <strong>AuditPass</strong>
+    <strong>____________</strong>    <strong>_______</strong>    <strong>____</strong>    <strong>__________________</strong>    <strong>_____________________</strong>    <strong>_________________</strong>    <strong>______________</strong>    <strong>____________</strong>    <strong>_________</strong>
+
+    "NAC_U"            5       2026    0.0177393254637805              0                      0                true               10           true   
+    "NAC_I"            5       2026    0.0121718724881777              0                      0                true               10           true   
+    "NAC_ITJ"          5       2026    0.0198565140768328              0                      0                true               10           true   
+    "NAC_A"            5       2026    0.0151960989210719              0                      0                true               10           true   
+    "NAC_U"           10       2026    0.0333872279024728              0                      0                true               20           true   
+    "NAC_I"           10       2026    0.0230358251464908              0                      0                true               20           true   
+    "NAC_A"           10       2026     0.039465257300386              0                      0                true               20           true   
+    "NAC_U"           20       2026    0.0920829230528417              0                      0                true               40           true   
+    "NAC_I"           20       2026      0.11475797769731              0                      0                true               40           true   
+    "NAC_U"            5       2027     0.022020426323986              0                      0                true               10           true   
+    "NAC_I"            5       2027    0.0163064188905816              0                      0                true               10           true   
+    "NAC_ITJ"          5       2027    0.0275552821329288              0                      0                true               10           true   
+    "NAC_A"            5       2027     0.180755751959391              0                      0                true                2           true   
+    "NAC_U"            5       2028    0.0189877465664951              0                      0                true               10           true   
+    "NAC_I"            5       2028    0.0138998325715515              0                      0                true               10           true   
+    "NAC_ITJ"          5       2028    0.0278264106185053              0                      0                true               10           true   
+    "NAC_A"            5       2028    0.0237204332163006              0                      0                true               10           true   
+    "NAC_Soft_U"       5       2026    0.0172677049424718              0                      0                true               10           true   
+    "NAC_Soft_I"       5       2026    0.0140849122162414              0                      0                true               10           true   
+

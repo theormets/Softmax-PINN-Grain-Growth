@@ -1,0 +1,41 @@
+
+Auditing seed 2026 NAC_U
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2026 NAC_I
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2026 NAC_ITJ
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2027 NAC_U
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2027 NAC_I
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2027 NAC_ITJ
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2028 NAC_U
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2028 NAC_I
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+
+Auditing seed 2028 NAC_ITJ
+Snapshot max difference 0; RMSE difference 0; audit pass 1
+      Model      GroupCount    mean_FinalRMSE    std_FinalRMSE    mean_FinalInterfaceRMSE    std_FinalInterfaceRMSE    mean_FinalAreaRelativeErrorPct    std_FinalAreaRelativeErrorPct    mean_R2SlopeErrorPct    std_R2SlopeErrorPct    mean_MeanTJAngleMAE    std_MeanTJAngleMAE    mean_MeanTJPositionError    std_MeanTJPositionError    mean_ValidTJCount    std_ValidTJCount
+    _________    __________    ______________    _____________    _______________________    ______________________    ______________________________    _____________________________    ____________________    ___________________    ___________________    __________________    ________________________    _______________________    _________________    ________________
+
+    "NAC_I"          3            0.017338          0.004684             0.062768                    0.01662                       1.8207                           0.6393                       11.636                 7.3909                 11.833                0.65181                  0.021664                    0.006987                  10                   0        
+    "NAC_ITJ"        3            0.029567         0.0088347              0.10496                   0.030076                       11.732                           4.5417                       70.667                 26.513                 7.9806                 1.6154                 0.0076224                   0.0035851                  10                   0        
+    "NAC_U"          3            0.026794         0.0057747              0.09476                   0.019259                        3.833                           2.2726                       26.279                 14.958                 15.746                0.28995                  0.032359                   0.0052319                  10                   0        
+
+SpatialCoarse: valid 10/10; max position difference 0.00048337113; max angle MAE 0.66000007 deg
+SpatialFine: valid 10/10; max position difference 0.0001625963; max angle MAE 0.17786246 deg
+TemporalCoarse: valid 10/10; max position difference 3.8946955e-07; max angle MAE 0.000296743 deg
+TemporalFine: valid 10/10; max position difference 1.954542e-07; max angle MAE 0.00014924061 deg
+Networks PASS: 9/9; checkpoint inventory: 360/360; reference TJ valid: 60/60
+Audit outputs: /data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/05_Results/E01_Elliptical_Benchmark/E01_3_Audit_20261207_100713_265
+E01_3 AUDIT PASS (reference geometry differences reported separately)

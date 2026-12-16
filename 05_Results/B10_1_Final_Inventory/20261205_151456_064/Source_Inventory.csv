@@ -1,0 +1,7 @@
+scripts,paths,present
+B08_1_Thin_NAC_PINN_Training.m,/data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/03_Verified_Scripts/B08_1_Thin_NAC_PINN_Training.m,1
+B08_2f_TJ_Adaptive_Full.m,/data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/03_Verified_Scripts/B08_2f_TJ_Adaptive_Full.m,1
+B08_3_Long_Horizon_T10.m,/data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/03_Verified_Scripts/B08_3_Long_Horizon_T10.m,1
+B08_4_Long_Horizon_T20.m,/data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/03_Verified_Scripts/B08_4_Long_Horizon_T20.m,1
+B09_1_MultiSeed_T5.m,/data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/03_Verified_Scripts/B09_1_MultiSeed_T5.m,1
+B09_2_Softmax_Ablation.m,/data/SG/matlab_results/PFM_matlab/NN/GPU_based/3_phase/Uniform_vs_biased_coll/publish_code/AC_PINN_2026_Verified_Work/03_Verified_Scripts/B09_2_Softmax_Ablation.m,1

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research archive, please cite this work."
+title: "Softmax-constrained physics-informed neural networks for multiphase grain growth: Global kinetics and local triple-junction accuracy"
+authors:
+  - family-names: "P."
+    given-names: "Sankarganesh"
+    affiliation: "National Institute of Technology Tiruchirappalli"
+  - family-names: "Kubendran Amos"
+    given-names: "P. G."
+    affiliation: "National Institute of Technology Tiruchirappalli"
+version: 1.0.0
+repository-code: "https://github.com/theormets/Softmax-PINN-Grain-Growth"
+type: software
+keywords:
+  - Physics-informed neural networks
+  - Phase-field modelling
+  - Allen-Cahn equation
+  - Grain growth
+  - Triple junction
+  - Grain-boundary anisotropy
